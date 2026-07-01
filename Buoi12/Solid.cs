@@ -114,7 +114,7 @@ public class MayIn1990 : IPrinter
         throw new NotImplementedException();
     }
 }
-
+//git remote add origin https://github.com/haunh766/net07_b12.git
 public class MayIn2010 : IPrinter
 {
     public void Photo()
