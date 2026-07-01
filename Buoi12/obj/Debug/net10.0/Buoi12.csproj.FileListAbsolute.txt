@@ -1,0 +1,14 @@
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/bin/Debug/net10.0/Buoi12
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/bin/Debug/net10.0/Buoi12.deps.json
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/bin/Debug/net10.0/Buoi12.runtimeconfig.json
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/bin/Debug/net10.0/Buoi12.dll
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/bin/Debug/net10.0/Buoi12.pdb
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.AssemblyInfoInputs.cache
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.AssemblyInfo.cs
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.csproj.CoreCompileInputs.cache
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.dll
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/refint/Buoi12.dll
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.pdb
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/Buoi12.genruntimeconfig.cache
+/Users/nguyenhuuhau/Crybersoft/NET07/B12/Buoi12/obj/Debug/net10.0/ref/Buoi12.dll
